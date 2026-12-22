@@ -1,0 +1,39 @@
+/* English & Adventures 4 · s4.css
+   Phần giao diện riêng Season 4, nạp SAU s3-nghin-dem.css để thay ảnh Season 3.
+   Theo ràng buộc engine: không dùng inset, aspect-ratio, :has(), gap trong flex. */
+
+/* Atlas tám nút menu: chưa có atlas Season 4 thì dùng atlas gốc của bộ giao diện (không dùng atlas Season 3);
+   tools/icon-s4.py ghép đủ tám nút thì js/icon-s4.js gắn lớp co-atlas-s4 và dùng atlas mới. */
+.dream-atlas[style*="menu-atlas"] { background-image: url(../dream-ui/assets/menu-atlas.png) !important; }
+.co-atlas-s4 .dream-atlas[style*="menu-atlas"] { background-image: url(../img/s4-ui/menu-atlas.png) !important; }
+
+/* Dải dưới thanh tiêu đề: vòng cổ đỏ đính chuông vàng thay dải gạch sao tám cánh của Season 3 */
+.thanh-td:after { background: url(../img/s4-ui/dai-chuong.svg) repeat-x left center / 20px 10px; opacity: .9; }
+
+/* Icon Season 4 trong điểm chạm: viền sáng nhẹ để nổi trên tranh */
+.hs .icon .icon-s4 { -webkit-filter: drop-shadow(0 0 4px rgba(255, 255, 255, .95)) drop-shadow(0 0 10px rgba(120, 200, 255, .6));
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, .95)) drop-shadow(0 0 10px rgba(120, 200, 255, .6)); }
+
+/* 10/12 (chơi thử): nút Tạm dừng nằm trên nền đỏ tía của bộ giao diện Season 3, nét nâu #665035 gần như không thấy → tô nét kem. */
+.giao-dien-co-tich .nut-hud .svg-bt g, .giao-dien-co-tich .nut-hud .svg-bt path { stroke: #fef8eb; }
+/* 10/12: màn thấp (điện thoại ngang), cụm nút mở ra cao tới thanh trên thì đẩy ô đếm (góc phải) hoặc tên cảnh (góc trái) né cột nút. */
+@media (max-height: 520px) {
+  /* 11/12: Chrome 83 không hiểu :has(), nên choi.js (danhDauCum) gắn lớp cum-mo-br / cum-mo-bl lên .choi khi cụm nút mở ở góc đó. */
+  .choi.cum-mo-br .hud-tren { padding-right: 62px; }
+  .choi.cum-mo-bl .hud-tren { padding-left: 62px; }
+}
+/* 10/12: biểu tượng atlas mang cỡ cứng 50×50 trong thuộc tính style nên to hơn nút nhỏ (56–66 px) và đè chữ dưới nút → ép về cỡ của nút nhỏ. */
+.nut-vuong.nho .dream-atlas { width: 36px !important; height: 36px !important; margin-left: -18px !important; top: 5px !important; }
+@media (max-height: 520px) { .nut-vuong.nho .dream-atlas { width: 30px !important; height: 30px !important; margin-left: -15px !important; top: 4px !important; } }
+
+/* 11/12: thẻ chọn nhánh kết ở màn thấp (điện thoại ngang 640×360): thu ô ảnh (giữ tỉ lệ 0.85 để vị trí hình nhân vật vẫn đúng),
+   chữ nhỏ lại, để câu hỏi và nút "Chọn" nằm trọn trong màn. */
+@media (max-height: 420px) {
+  .chon h3 { font-size: 19px; margin: 0 0 4px; padding: 0 16px; }
+  .chon .hang-the { flex-wrap: nowrap; }
+  .chon .the-chon { width: 262px; min-height: 0; margin: 4px 8px; padding: 8px 10px 46px; }
+  .chon .the-chon .anh-the { width: 46%; padding-top: 39.1%; margin: 0 auto; }
+  .chon .the-chon .t1 { font-size: 16px; margin-top: 2px; }
+  .chon .the-chon .t2 { font-size: 12.5px; margin-top: 2px; line-height: 1.3; }
+  .chon .the-chon .nut-the { bottom: 8px; height: 32px; min-height: 0; padding: 0 10px; font-size: 16px; line-height: 32px; }
+}

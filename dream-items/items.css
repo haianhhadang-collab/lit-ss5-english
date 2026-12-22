@@ -1,0 +1,4 @@
+/* Ảnh thay emoji giữ cỡ em của giao diện và không nhận sự kiện kéo/chạm. */
+img.ctp-art { object-fit: contain; vertical-align: middle; -webkit-user-drag: none; user-select: none; }
+.thoai .chan-dung .icon img.ctp-art { position: static; left: auto; top: auto; bottom: auto; margin: 0; transform: none; }
+.ghost img.ctp-art { pointer-events: none; }

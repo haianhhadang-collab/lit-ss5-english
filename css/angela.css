@@ -1,0 +1,84 @@
+/* E/CA LIT · màn của Angela (js/angela.js) */
+.phu.lit-phu { background: radial-gradient(ellipse at 28% 60%, rgba(255, 196, 120, .34), rgba(38, 24, 56, .86) 62%); display: block; }
+.lit-san { position: absolute; left: 0; top: 0; right: 0; bottom: 0; overflow: hidden; }
+.lit-ket { background: radial-gradient(1.5px 1.5px at 12% 20%, #fff, transparent), radial-gradient(2px 2px at 34% 12%, #ffe9b0, transparent), radial-gradient(1.5px 1.5px at 52% 26%, #fff, transparent), radial-gradient(2px 2px at 71% 9%, #fff, transparent), radial-gradient(1.5px 1.5px at 88% 22%, #ffe9b0, transparent), radial-gradient(2px 2px at 94% 48%, #fff, transparent), linear-gradient(rgba(14, 16, 52, .9), rgba(46, 30, 84, .72)); }
+.lit-dang .lit-moi { visibility: hidden; }
+.lit-angela { position: absolute; left: -10%; bottom: -1.5%; width: 56%; height: 97%; object-fit: contain; object-position: 50% 100%; filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .35)); pointer-events: none; }
+.lit-cot { position: absolute; left: 36%; right: 3%; top: 64px; bottom: 22px; display: flex; flex-direction: column; }
+.lit-muc { display: flex; flex-wrap: wrap; margin-bottom: 6px; }
+.lit-muc button { margin: 0 6px 6px 0; padding: 7px 14px; border: 0; border-radius: 99px; font-size: 16px; font-weight: 700; color: #fff; background: rgba(255, 255, 255, .18); cursor: pointer; }
+.lit-muc button.dang { background: #f0683c; }
+.lit-bang { box-sizing: border-box; padding-bottom: 18px; flex: 1 1 auto; min-height: 0; display: flex; align-items: center; justify-content: center; }
+.lit-vua { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; }
+.lit-hop { flex: 0 0 auto; position: relative; padding: 26px 26px 12px; border-radius: 22px; background: #fffaf1; color: #3b2a22; box-shadow: 0 10px 28px rgba(0, 0, 0, .35); }
+.lit-hop:before { content: ""; position: absolute; left: -15px; top: 44px; border: 9px solid transparent; border-right-color: #fffaf1; border-left-width: 0; border-right-width: 16px; }
+.lit-ten { position: absolute; left: 22px; top: -17px; padding: 5px 16px; border-radius: 99px; background: #f0683c; color: #fff; font-size: 19px; font-weight: 700; }
+.lit-ten small { font-size: 13px; opacity: .9; margin-left: 4px; }
+.lit-en { font-size: 23px; line-height: 1.36; font-weight: 700; }
+.lit-vi { margin-top: 7px; font-size: 18px; line-height: 1.42; color: #7b6457; }
+.lit-vi.to { margin: 0; font-size: 22px; font-weight: 700; color: #3b2a22; }
+.lit-nut { margin-top: 6px; display: flex; justify-content: flex-end; align-items: center; }
+.lit-nut .ctp-art { width: 26px !important; height: 26px !important; }
+.lit-bo { position: absolute; right: 18px; top: 14px; padding: 8px 16px; border: 0; border-radius: 99px; background: rgba(0, 0, 0, .4); color: #fff; font-size: 16px; font-weight: 700; cursor: pointer; }
+.lit-o { margin: 0 14px; text-align: center; animation: litHien .35s ease-out both; }
+.lit-o b { display: block; margin-top: 6px; font-size: 19px; color: #fff; text-shadow: 0 2px 3px rgba(0, 0, 0, .5); }
+.lit-anh { height: 200px; max-width: 260px; object-fit: contain; display: block; margin: 0 auto; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, .4)); }
+.lit-nv { height: 190px; width: 190px; object-fit: contain; display: block; filter: drop-shadow(0 5px 8px rgba(0, 0, 0, .35)); }
+.lit-bt, .lit-vat { display: inline-flex; align-items: center; justify-content: center; width: 132px; height: 132px; border-radius: 30px; background: rgba(255, 250, 241, .95); font-style: normal; font-size: 96px; box-shadow: 0 6px 14px rgba(0, 0, 0, .3); }
+.lit-bt svg { width: 88px; height: 88px; }
+.lit-chu { width: 168px; margin: 0 9px; padding: 14px 6px 12px; border-radius: 22px; text-align: center; background: rgba(255, 250, 241, .96); color: #3b2a22; box-shadow: 0 6px 14px rgba(0, 0, 0, .3); animation: litHien .45s ease-out both; }
+.lit-chu:nth-child(2) { animation-delay: .35s; } .lit-chu:nth-child(3) { animation-delay: .7s; }
+.lit-chu i { display: block; font-style: normal; font-weight: 700; font-size: 68px; line-height: 1; color: #f0683c; }
+.lit-chu:nth-child(2) i { color: #e0457b; } .lit-chu:nth-child(3) i { color: #2a8fb8; }
+.lit-chu b { display: block; margin-top: 6px; font-size: 20px; } .lit-chu small { font-size: 15px; color: #7b6457; }
+.lit-hieu { text-align: center; color: #fff; text-shadow: 0 3px 8px rgba(0, 0, 0, .45); animation: litHien .4s ease-out both; }
+.lit-hieu b { display: block; font-size: 62px; letter-spacing: 2px; } .lit-hieu small { font-size: 24px; }
+.lit-hieu.nho b { font-size: 42px; }
+.lit-manh i { display: inline-block; width: 88px; height: 100px; line-height: 100px; margin: 0 7px; border-radius: 16px; text-align: center; font-style: normal; font-size: 56px; font-weight: 700; color: #8a4a12; background: linear-gradient(#fff3c9, #ffd873); box-shadow: 0 0 20px rgba(255, 220, 120, .75), 0 5px 0 #c98a2c; animation: troi 2.6s ease-in-out infinite; }
+.lit-manh i:nth-child(2) { animation-delay: .3s; } .lit-manh i:nth-child(3) { animation-delay: .6s; } .lit-manh i:nth-child(4) { animation-delay: .9s; }
+.lit-nn { margin-right: 18px; } .lit-nn b { display: inline-block; margin: 0 5px; padding: 13px 16px; border-radius: 14px; font-size: 24px; color: #3b2a22; background: #ffd873; }
+.lit-web { text-decoration: none; font-size: 21px; }
+.lit-sao { position: relative; width: 250px; height: 250px; }
+.lit-sao .mat-troi { position: absolute; left: 80px; top: 80px; width: 90px; height: 90px; border-radius: 50%; background: radial-gradient(circle at 40% 38%, #fff3b8, #ffb02e 65%, #f07a1c); box-shadow: 0 0 46px #ffb84a; }
+.lit-sao .quy-dao { position: absolute; left: 15px; top: 15px; width: 220px; height: 220px; box-sizing: border-box; border: 2px dashed rgba(255, 255, 255, .4); border-radius: 50%; animation: xoayNhe 14s linear infinite; }
+.lit-sao .hanh-tinh { position: absolute; left: 95px; top: -14px; width: 28px; height: 28px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #f3e6d8, #a88c78); }
+.lit-moi { position: absolute; left: 1%; bottom: 34px; width: 210px; height: 52%; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.lit-moi img { position: absolute; left: 50%; bottom: 0; height: 100%; transform: translateX(-50%); filter: drop-shadow(0 5px 8px rgba(0, 0, 0, .4)); }
+.lit-moi span { position: absolute; left: 172px; top: 28%; width: max-content; max-width: 224px; box-sizing: border-box; padding: 8px 14px; border: 3px solid #f0683c; border-radius: 18px; background: linear-gradient(#fffdf6, #ffeec2); color: #3b2a22; font-size: 16.5px; line-height: 1.25; font-weight: 700; text-align: left; box-shadow: 0 5px 14px rgba(0, 0, 0, .35); transform-origin: -20px 19px; animation: litLucLac 3s ease-in-out infinite, litSang 1.5s ease-in-out infinite; }
+/* đuôi bong bóng chỉ về phía Angela: lớp cam viền ngoài, lớp sáng bên trong */
+.lit-moi span:before, .lit-moi span:after { content: ""; position: absolute; left: -18px; top: 19px; margin-top: -10px; border: 10px solid transparent; border-left-width: 0; border-right: 16px solid #f0683c; }
+.lit-moi span:after { left: -12px; margin-top: -7px; border-width: 7px 12px 7px 0; border-right-color: #fff5d9; }
+.lit-moi:hover span, .lit-moi:focus span { animation-play-state: paused; }
+/* lúc lắc một nhịp rồi nghỉ để còn đọc được chữ */
+@keyframes litLucLac { 0%, 44%, 100% { transform: none; } 6% { transform: rotate(-5deg) scale(1.05); } 13% { transform: rotate(4.5deg) scale(1.07); } 20% { transform: rotate(-3.5deg) scale(1.06); } 27% { transform: rotate(2.5deg) scale(1.04); } 35% { transform: rotate(-1deg) scale(1.01); } }
+@keyframes litSang { 0%, 100% { box-shadow: 0 5px 14px rgba(0, 0, 0, .35), 0 0 0 0 rgba(255, 196, 84, .85); } 55% { box-shadow: 0 5px 14px rgba(0, 0, 0, .35), 0 0 22px 9px rgba(255, 196, 84, .55); } }
+.lit-thiep { position: relative; display: flex; align-items: center; width: 640px; max-width: 92%; height: 400px; max-height: 88%; border-radius: 28px; background: linear-gradient(120deg, #ffd9a8, #fffaf1 55%); color: #3b2a22; overflow: hidden; box-shadow: 0 16px 40px rgba(0, 0, 0, .5); }
+.lit-thiep img { flex: 0 0 44%; height: 190%; width: 44%; align-self: flex-start; margin-top: 14px; object-fit: cover; object-position: 50% 0; }
+.lit-loi { flex: 1; padding-right: 22px; } .lit-loi .nut { display: block; margin: 14px 0 0; } .lit-loi .lit-en { font-size: 28px; }
+@keyframes litHien { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@media (max-height: 520px) {
+  .lit-cot { top: 46px; bottom: 8px; left: 33%; } .lit-muc button { font-size: 13px; padding: 5px 10px; margin: 0 4px 4px 0; } .lit-muc { margin-bottom: 0; }
+  .lit-hop { padding: 18px 16px 4px; border-radius: 16px; } .lit-ten { font-size: 14px; top: -13px; padding: 3px 12px; } .lit-ten small { font-size: 11px; }
+  .lit-en { font-size: 16px; line-height: 1.3; } .lit-vi { font-size: 14px; line-height: 1.32; margin-top: 3px; } .lit-vi.to { font-size: 16px; }
+  .lit-nut { margin-top: 0; } .lit-nut .nut { min-height: 44px; font-size: 16px; margin: 3px; padding: 4px 14px; }
+  .lit-bo { top: 6px; right: 10px; font-size: 13px; padding: 6px 12px; min-height: 36px; }
+  .lit-bang { padding-left: 110px; } .lit-nv { height: 60px; width: 60px; } .lit-anh { height: 70px; max-width: 110px; } .lit-o { margin: 0 8px; } .lit-o b { font-size: 13px; margin-top: 2px; } .lit-bt, .lit-vat { width: 66px; height: 66px; border-radius: 16px; font-size: 48px; } .lit-bt svg { width: 46px; height: 46px; }
+  .lit-chu { width: 108px; padding: 5px; border-radius: 14px; } .lit-chu i { font-size: 36px; } .lit-chu b { font-size: 14px; margin-top: 2px; } .lit-chu small { font-size: 11px; }
+  .lit-hieu b { font-size: 36px; } .lit-hieu small { font-size: 15px; } .lit-hieu.nho b { font-size: 26px; } .lit-manh i { width: 50px; height: 58px; line-height: 58px; font-size: 32px; margin: 0 4px; }
+  .lit-nn b { font-size: 16px; padding: 8px 10px; margin: 0 3px; } .lit-sao { transform: scale(.5); margin: -62px 0; } .lit-web { font-size: 16px; }
+  .lit-moi { width: 130px; height: 50%; bottom: 26px; } .lit-moi span { left: 2px; top: auto; bottom: 103%; width: 138px; max-width: none; font-size: 12.5px; line-height: 1.24; padding: 6px 9px; border-width: 2px; border-radius: 13px; transform-origin: 45% 120%; }
+  .lit-moi span:before { left: 52px; top: 100%; margin-top: 0; border: 8px solid transparent; border-bottom-width: 0; border-top: 11px solid #f0683c; }
+  .lit-moi span:after { left: 54px; top: 100%; margin-top: -1px; border: 6px solid transparent; border-bottom-width: 0; border-top: 8px solid #ffeec2; }
+  .lit-thiep { height: 290px; width: 520px; } .lit-loi .lit-en { font-size: 22px; }
+}
+/* điện thoại rất hẹp: đưa bong bóng lên góc trên, đuôi dài ra, để không đè tên game */
+@media (max-height: 520px) and (max-width: 720px) {
+  .lit-moi span { width: 138px; font-size: 11.5px; bottom: auto; top: calc(32px - 50vh); } .lit-moi span:before { border-top-width: 42px; } .lit-moi span:after { border-top-width: 36px; }
+}
+@media (max-height: 520px) and (max-width: 600px) { .lit-moi span { width: 112px; font-size: 11px; line-height: 1.2; padding: 4px 7px; } .lit-moi span:before { border-top-width: 24px; } .lit-moi span:after { border-top-width: 19px; } }
+@media (prefers-reduced-motion: reduce) { .lit-san *, .lit-moi * { animation: none !important; } }
+/* Bản Trung: chữ Hán kèm pinyin cao hơn chữ Latinh nên thu dòng lại một chút */
+.lit-en .zh.co-py { line-height: 1.78; } .lit-en .zh rt { font-size: .5em; }
+@media (max-height: 520px) { .lit-en .zh.co-py { line-height: 1.62; } }
+/* Logo Season 2 sáng và to, nằm ngay sau bảng hình: giấu đi khi Angela đang nói */
+body.lit-dang .logo { visibility: hidden; }

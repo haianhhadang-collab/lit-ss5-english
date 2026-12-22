@@ -1,0 +1,5 @@
+Bộ vật phẩm & emoji cổ tích v1 — tích hợp lớp hiển thị, 30/11/2026.
+Nguồn: bo-vat-pham-co-tich-v1 trong dự án. Minh họa image_gen tích hợp; ký hiệu SVG tự dựng, xuất PNG.
+Runtime chỉ cần js/data.js, js/inventory.js và các PNG đã xuất. Không cần atlas/công cụ dựng trong APK.
+CTP.hinhVat(data, MA) dùng cả mã truyện và mã vật phẩm. Emoji chung chuyển tại lúc dựng DOM, không sửa JSON, input, thuộc tính hoặc trạng thái chơi.
+Không thay chân dung NPC/tranh nền thật; không sửa cơ chế sử dụng, số lượng, nhiệm vụ hoặc bản lưu.
