@@ -11,7 +11,7 @@ CTP.CAU_HINH = {
   phu_de: { vi: "Ai ở đó không?", en: "" },
   ten_trung: "",   // tên Season 4 bản tiếng Trung (người dùng chọn 10/12)
   ghi_cong: "For B&B",
-  phien_ban: "1.3.1",
+  phien_ban: "1.3.4",
   // Season 1 dùng "ctp.", Season 2 "ctp2.", Season 3 "ctp3.", Season 4 "ctp4.". Không đổi chuỗi này sau khi phát hành, kẻo mất bản lưu.
   khoa_luu: "ecalit5.",
   // Nền màn mở đầu. Không khai thì engine lấy bìa của chương đang chơi.
